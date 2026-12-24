@@ -2,6 +2,8 @@
 
 **Una máquina del tiempo para cualquier CSV o Excel.** Dale a reproducir, recorre la historia de tus datos y descubre qué causó cada pico o caída.
 
+### 👉 [Probar la app en vivo](https://datareplay-mk7jkxe4wzvappmeuhs5vbh.streamlit.app/)
+
 ![Python](https://img.shields.io/badge/python-3.11%2B-blue)
 ![Streamlit](https://img.shields.io/badge/hecho%20con-Streamlit-FF4B4B)
 ![Licencia](https://img.shields.io/badge/licencia-MIT-green)
