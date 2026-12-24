@@ -1,0 +1,20 @@
+# "Tape deck" theme: deep navy surfaces with an amber playhead accent.
+[theme]
+base = "dark"
+primaryColor = "#FFB547"
+backgroundColor = "#101426"
+secondaryBackgroundColor = "#1A2038"
+textColor = "#E8EAF6"
+borderColor = "#2C3458"
+baseRadius = "medium"
+showWidgetBorder = true
+font = "sans-serif"
+
+[server]
+maxUploadSize = 200
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
