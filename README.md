@@ -27,7 +27,7 @@ python -m streamlit run app.py
 Abre con datos de ejemplo: un año de ventas con un pico viral, una caída de inventario y un cambio de precio.
 
 ## Opcional: Gemini
-Copia `.env.example` como `.env`, pon tu `GEMINI_API_KEY` y reinicia la app. Nunca subas `.env`.
+Copia `.env.example` como `.env`, pon tu `GEMINI_API_KEY` y reinicia la app.
 
 ## Privacidad
 Si lo ejecutas en tu computadora, tus archivos se quedan en ella. El narrador con IA solo se usa al pulsar su botón y recibe únicamente cifras agregadas y nombres de segmentos.
